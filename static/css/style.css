@@ -1,0 +1,244 @@
+
+:root {
+    --orangered: #FF4500;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+/* Style du carrousel */
+#shopNestCarousel {
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Style des slides */
+.carousel-item {
+    height: 100vh;
+    min-height: 300px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+/* Animation pour les slides entrants */
+.carousel-item.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Animation pour les slides sortants */
+.carousel-item {
+    opacity: 0;
+    transform: scale(1.05);
+}
+
+/* Style de la légende */
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 0.5rem;
+    padding: 2rem;
+    transform: translateY(20px);
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+/* Animation de la légende pour le slide actif */
+.carousel-item.active .carousel-caption {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* Style du titre */
+.carousel-caption h5 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--orangered);
+    margin-bottom: 1rem;
+}
+
+/* Style du texte descriptif */
+.carousel-caption p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Style des indicateurs */
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--orangered);
+    margin: 0 8px;
+    transition: width 0.3s ease;
+}
+
+/* Indicateur actif */
+.carousel-indicators .active {
+    width: 30px;
+    border-radius: 15px;
+}
+
+/* Style des boutons de navigation */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    font-size: 2rem;
+    filter: invert(1) sepia(1) saturate(5) hue-rotate(-10deg);
+}
+
+/* Style du conteneur central */
+.welcome-container {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: transparent;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 999;
+    color: #fff;
+    background-color: transparent;
+}
+
+/* Style du titre principal */
+.welcome-container h1 {
+    font-size: 6rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    width: max-content;
+    color: #000;
+}
+
+/* Style de la marque */
+.welcome-container .brand {
+    color: var(--orangered);
+}
+
+/* Style de la description */
+.demo1 {
+    font-size: 1.2rem;
+    color: #000 !important;
+    margin-bottom: 2rem;
+    font-weight: bold;
+    z-index: 999;
+    text-align: center;
+    padding: .5rem;
+    height: 50px;
+    overflow: visible !important;
+}
+
+/* Style des boutons */
+.welcome-container .btn {
+    background-color: var(--orangered);
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    margin: 0 0.5rem;
+    border: none;
+    border-radius: 0.25rem;
+    transition: background-color 0.3s ease;
+}
+
+.welcome-container .btn:hover {
+    background-color: #e03e00;
+}
+.welcome-container .btn {
+    width: max-content;
+    border: none;
+    font-size: 17px;
+    padding: 1em 2em;
+    position: relative;
+    display: flex;
+    place-items: center;
+    overflow: hidden;
+    z-index: 1;
+    background: #caf0f8;
+    border-radius: 8px;
+    box-shadow: 2px 2px 0 #333,
+               2px 2px 200px #ffba08 inset;
+    color: #000;
+    font-weight: bold;
+  }
+  
+  .welcome-container .btn:active {
+    transform: scale(.98);
+  }
+  
+  .welcome-container .btn i{
+    margin-right: 10px;
+  }
+
+  .welcome-container .btn:hover {
+    box-shadow: 2px 2px 0 #333,
+               2px 2px 200px #003566 inset;
+  }
+  
+  .welcome-container .btn::before {
+    content: '';
+    position: absolute;
+    left: -41%;
+    width: 150%;
+    height: 300%;
+    border-radius: 50%;
+    box-shadow: 2px 2px 0 #333,
+               0 0 0 8px #d00000 inset,
+               0 0 0 16px #dc2f02 inset,
+               0 0 0 24px #e85d04 inset,
+               0 0 0 32px #f48c06 inset,
+               0 0 0 40px #faa307 inset;
+    z-index: -1;
+    transition: .2s;
+  }
+  
+  .welcome-container .btn:active::before {
+    opacity: .001;
+    box-shadow: 2px 2px 200px #03045e inset;
+  }
+  
+  .welcome-container .btn:hover::before {
+    box-shadow: 2px 2px 0 #333,
+               0 0 0 8px #90e0ef inset,
+               0 0 0 16px #48cae4 inset,
+               0 0 0 24px #00b4d8 inset,
+               0 0 0 32px #0096c7 inset,
+               0 0 0 40px #0077b6 inset;
+    left: -9%;
+    width: 150%;
+    height: 300%;
+  }
+/* Media query pour la responsivité */
+@media (max-width: 576px) {
+    #shopNestCarousel {
+        height: 50vh;
+    }
+    .carousel-item {
+        height: 50vh;
+    }
+    .carousel-caption h5 {
+        font-size: 1.5rem;
+    }
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+    .welcome-container{
+        /* top: 0%; */
+        bottom: 0%;
+        transform: translate(-50%, 0%);
+    }
+    .welcome-container h1 {
+        font-size: 1.8rem;
+        color: black;
+    }
+    .welcome-container p {
+        font-size: 1rem;
+    }
+    .welcome-container .btn {
+        display: block;
+        width: 100%;
+        margin: 0.5rem 0;
+    }
+}
