@@ -13,9 +13,11 @@ $username = $_SESSION['username'] ?? 'Utilisateur';
   <title>ShopNest</title>
 
     <!-- Bootstrap 5 CSS -->
-    <link href="../static/framework/bootstrap-5.0.2-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="../static/framework//fontawesome-free-6.6.0-web/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
   <style>
     body { font-family: Arial, sans-serif; padding: 20px; background: #f4f4f4; }
     .course { border: 1px solid #ccc; padding: 20px; margin-bottom: 20px; background: white; border-radius: 5px; position: relative; }
@@ -427,7 +429,7 @@ $username = $_SESSION['username'] ?? 'Utilisateur';
 
 
     <!-- Bootstrap JS -->
-    <script src="../static/framework/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     let showCreateCourse = document.getElementById('showCreateCourse');
     let createCourseForm = document.getElementById('createCourseForm');
